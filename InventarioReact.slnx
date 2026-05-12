@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FrontendReact/frontendreact.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
